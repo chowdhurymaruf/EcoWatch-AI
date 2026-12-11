@@ -1,0 +1,6 @@
+paho-mqtt>=2,<3
+pandas
+plotly
+streamlit
+streamlit-autorefresh
+tzdata
